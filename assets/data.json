@@ -1,0 +1,96 @@
+[
+    {
+        "input": "halo",
+        "response": [
+            "Halo! Ada yang bisa aku bantu?",
+            "Hai!",
+            "Halo, senang bertemu denganmu."
+        ]
+    },
+    {
+        "input": "hai",
+        "response": [
+            "Hai juga!",
+            "Halo!",
+            "Hai, apa kabar?"
+        ]
+    },
+    
+  {
+    "input": "cek suhu telur",
+    "response": [
+      "Halo! Hasil pengecekan suhu terkini sudah berhasil dibaca dari sistem pemantauan. Untuk bagian inkubator penetasan, suhu saat ini terukur di angka 37,6°C dengan tingkat kelembapan sekitar 58%, dan kondisi tersebut masih tergolong normal karena berada tepat di rentang ideal penetasan telur ayam antara 37,5°C hingga 37,8°C sehingga perkembangan embrio bisa berjalan dengan baik. Sementara itu, suhu di area rak penyimpanan tercatat 14°C yang masih terbilang cukup aman untuk penyimpanan jangka pendek dalam beberapa hari ke depan, namun belum cukup dingin jika tujuan utamanya adalah menyimpan stok telur dalam waktu yang lebih lama agar kesegarannya tetap terjaga secara optimal. Sebaiknya pantau terus perubahan suhu di kedua area ini secara berkala, terutama saat cuaca di luar sedang tidak menentu, agar kestabilan lingkungan tetap terjaga sejak pagi hingga malam hari.",
+      "Saat ini suhu di inkubator penetasan terpantau stabil pada 37,6°C dengan kelembapan 58%, yang berarti masih aman dan sesuai untuk proses penetasan tanpa memicu panas berlebih. Di sisi lain, suhu pada ruang atau rak penyimpanan berada di angka 14°C yang cukup layak untuk pemakaian harian jangka pendek, tetapi kurang optimal apabila kamu berencana menyimpan telur lebih lama supaya kualitas dan kesegarannya tidak cepat menurun. Jika ada perubahan kondisi ruangan atau perangkat pemanas, segera lakukan pengecekan lanjutan."
+    ]
+  },
+  {
+    "input": "cek suhu inkubator",
+    "response": [
+      "Pembacaan sensor di dalam inkubator penetasan saat ini menunjukkan suhu 37,6°C dengan kelembapan udara 58%, sehingga kondisi lingkungan masih berada pada zona nyaman yang dibutuhkan untuk penetasan telur ayam. Rentang suhu ideal umumnya berada di kisaran 37,5°C sampai 37,8°C, jadi fluktuasi kecil di sekitar angka tersebut masih tergolong wajar selama tidak bertahan terlalu lama di luar batas aman. Pastikan pemanas, kipas sirkulasi, dan wadah air pelembap tetap berfungsi normal agar kondisi panas dan kelembapan di dalam ruang inkubator tetap seimbang sepanjang hari.",
+      "Kondisi suhu inkubator terpantau berada di angka 37,6°C dengan kelembapan 58%, yang menunjukkan bahwa sistem pemanas dan sirkulasi udara masih bekerja dalam batas normal. Pada fase penetasan, kestabilan suhu di sekitar 37,5°C hingga 37,8°C sangat membantu menjaga perkembangan embrio agar tetap optimal tanpa mengalami stres akibat panas berlebih maupun kedinginan. Tetap lakukan pemantauan rutin terutama saat malam hari atau ketika suhu ruangan luar berubah drastis."
+    ]
+  },
+  {
+    "input": "cek suhu penyimpanan telur",
+    "response": [
+      "Hasil pengecekan di ruang atau rak penyimpanan telur saat ini mencatat suhu 14°C, yang masih cukup aman untuk penyimpanan jangka pendek selama beberapa hari sebelum telur digunakan atau didistribusikan. Namun, jika targetmu adalah menjaga kesegaran telur dalam waktu yang lebih panjang, suhu ruang seperti 14°C belum cukup dingin untuk memperlambat penurunan kualitas secara maksimal. Pastikan juga area penyimpanan tidak terkena sinar matahari langsung dan memiliki aliran udara yang tidak terlalu pengap.",
+      "Suhu tempat penyimpanan telur saat ini berada di kisaran 14°C, sehingga kondisi tersebut terbilang cukup untuk kebutuhan penyimpanan singkat dalam waktu dekat. Apabila kamu ingin mempertahankan kualitas dan kesegaran telur lebih lama, diperlukan suhu yang lebih dingin dan konsisten agar perubahan kualitas berlangsung lebih lambat. Perhatikan pula kebersihan rak dan pastikan telur tidak bertumpuk terlalu tinggi."
+    ]
+  },
+  {
+    "input": "suhu inkubator naik 39 derajat",
+    "response": [
+      "Kalau suhu di dalam inkubator tiba-tiba naik melewati ambang batas aman 38,5°C dan menyentuh 39°C, risikonya cukup besar karena panas berlebih dapat membuat embrio mengalami stres panas, dehidrasi, atau bahkan berujung gagal menetas apabila dibiarkan terlalu lama tanpa penanganan. Langkah pertama yang sebaiknya segera dilakukan adalah memeriksa aliran sirkulasi udara atau membuka lubang ventilasi sedikit agar kelebihan panas bisa keluar, lalu periksa juga kinerja elemen pemanas dan thermostat supaya suhu dapat berangsur turun kembali ke kisaran ideal 37,6°C tanpa penurunan yang terlalu drastis. Setelah suhu kembali normal, amati kembali pembacaan sensor beberapa saat ke depan untuk memastikan sistem kontrol bekerja stabil.",
+      "Kenaikan suhu inkubator hingga 39°C sudah melewati batas ideal penetasan sekitar 37,5°C sampai 37,8°C sehingga berpotensi menimbulkan stres pada embrio dan mengganggu proses perkembangan di dalam cangkang. Segera cek ventilasi udara, pastikan kipas sirkulasi berjalan normal jika tersedia, serta periksa pengaturan thermostat atau pemanas agar suhu turun perlahan ke tingkat yang aman. Hindari perubahan suhu yang terlalu mendadak agar kondisi embrio tetap terjaga."
+    ]
+  },
+  {
+    "input": "suhu penyimpanan telur biar awet",
+    "response": [
+      "Untuk menjaga kesegaran dan kualitas telur agar bisa bertahan lebih dari seminggu, suhu penyimpanan idealnya berada di rentang dingin yang stabil sekitar 1°C hingga 4°C seperti di dalam lemari pendingin yang terjaga suhunya. Selain memperhatikan angka suhu, usahakan untuk tidak terlalu sering memindah-mindahkan telur dari suhu dingin ke suhu ruang karena perbedaan suhu yang cukup jauh dapat memicu munculnya embun atau kondensasi pada cangkang. Embun tersebut berisiko memicu pertumbuhan bakteri, terlebih lagi jika terdapat retakan halus pada kulit telur, sehingga sebaiknya keluarkan telur secukupnya saja saat akan digunakan.",
+      "Agar stok telur tetap segar dan awet dalam penyimpanan yang lebih lama, simpan di suhu dingin yang konsisten di kisaran 1°C sampai 4°C serta hindari fluktuasi suhu yang terlalu sering. Keluar-masuk telur dari lingkungan dingin ke suhu ruangan bisa memicu embun di permukaan cangkang yang kurang baik bagi kebersihan dan daya tahan telur. Pastikan juga telur diletakkan dengan posisi yang stabil dan tidak tertindih beban berat."
+    ]
+  },
+  {
+    "input": "atur peringatan suhu telur",
+    "response": [
+      "Pengaturan peringatan otomatis kini sudah aktif dengan batas atas di 38,2°C untuk inkubator penetasan dan di atas 6°C untuk ruang atau rak penyimpanan telur. Begitu salah satu bagian terdeteksi melewati batas suhu aman tersebut, sistem akan langsung memberikan pemberitahuan agar kamu bisa segera melakukan pengecekan dan tindakan penyesuaian sebelum kondisi memburuk. Pastikan perangkat pemantau tetap aktif dan terhubung dengan baik agar notifikasi dapat diterima tepat waktu.",
+      "Batas notifikasi otomatis sudah diterapkan untuk memantau kenaikan suhu di atas 38,2°C pada inkubator penetasan serta di atas 6°C pada area penyimpanan. Apabila pembacaan suhu melewati salah satu batas tersebut, peringatan akan segera dimunculkan sehingga kamu bisa langsung memeriksa ventilasi, pendinginan, atau perangkat terkait. Kamu juga bisa mengubah batas suhu ini kapan saja sesuai kebutuhan."
+    ]
+  },
+  {
+    "input": "kenapa telur berembun saat dikeluarkan",
+    "response": [
+      "Telur yang baru dikeluarkan dari suhu dingin ke suhu ruangan sering berembun karena uap air di udara hangat mengembun saat menyentuh permukaan cangkang telur yang lebih dingin. Kondisi lembap akibat embun ini sebaiknya tidak dibiarkan menumpuk terlalu lama karena air pada kulit telur dapat memudahkan bakteri masuk, terutama bila cangkang memiliki pori-pori terbuka atau retak halus. Sebaiknya keluarkan telur secukupnya saja sesuai kebutuhan pemakaian dan biarkan suhunya menyesuaikan secara wajar tanpa menggosok cangkangnya secara kasar.",
+      "Munculnya embun pada cangkang telur merupakan proses kondensasi alami ketika udara hangat bertemu permukaan dingin setelah keluar dari tempat penyimpanan bersuhu rendah. Walaupun terlihat sepele, cangkang yang basah atau lembap terlalu lama kurang ideal dari sisi kebersihan dan keamanan pangan. Karena itu, ambil telur sesuai keperluan saja dan simpan kembali sisanya di tempat yang sesuai."
+    ]
+  },
+  {
+    "input": "apakah suhu 14 derajat aman untuk telur",
+    "response": [
+      "Suhu 14°C pada ruang penyimpanan tergolong cukup aman untuk pemakaian jangka pendek dalam hitungan beberapa hari, asalkan kondisi ruangan tidak terlalu lembap dan tidak terkena paparan panas langsung. Namun, untuk penyimpanan dalam jangka waktu yang lebih panjang, suhu tersebut belum cukup rendah sehingga kesegaran telur bisa turun lebih cepat dibandingkan jika disimpan di suhu dingin sekitar 1°C hingga 4°C. Sesuaikan lama penyimpanan dengan kondisi suhu ruang agar kualitas telur tetap terjaga.",
+      "Untuk penyimpanan singkat beberapa hari, suhu sekitar 14°C masih dapat diterima selama suhunya relatif stabil dan tidak cepat berubah-ubah. Meski begitu, jika tujuannya menyimpan stok telur lebih lama agar tetap segar, suhu dingin di kisaran 1°C sampai 4°C jauh lebih ideal. Selalu perhatikan juga sirkulasi udara serta kebersihan area penyimpanan."
+    ]
+  },
+  {
+    "input": "berapa suhu ideal inkubator telur",
+    "response": [
+      "Suhu ideal untuk inkubator penetasan telur ayam umumnya berada di sekitar 37,5°C hingga 37,8°C dengan kelembapan yang terjaga agar perkembangan embrio berlangsung lancar. Menjaga suhu tetap berada di rentang ini jauh lebih penting daripada mengejar angka tertentu sesaat, karena kestabilan suhu membantu proses pertumbuhan di dalam telur berjalan konsisten. Pastikan sensor suhu dan alat pengatur panas dicek secara berkala agar pembacaannya selalu akurat.",
+      "Rentang suhu yang disarankan untuk inkubator penetasan telur ayam berada di kisaran 37,5°C sampai 37,8°C, disertai pengaturan kelembapan yang sesuai. Suhu yang terlalu tinggi atau terlalu rendah dalam waktu lama dapat mengganggu proses penetasan dan menurunkan daya tetas. Oleh karena itu, pantau terus kondisi inkubator secara rutin sejak awal proses."
+    ]
+  },
+  {
+    "input": "status alarm suhu telur",
+    "response": [
+      "Sistem peringatan suhu saat ini dalam kondisi siaga dan siap memantau batas atas 38,2°C untuk inkubator penetasan serta di atas 6°C untuk ruang penyimpanan telur. Selama pembacaan suhu di kedua area masih berada di bawah batas peringatan tersebut, status pemantauan tergolong normal dan tidak ada pemicu alarm aktif. Jika sewaktu-waktu suhu melewati batas yang ditentukan, notifikasi akan langsung muncul untuk membantu kamu bertindak cepat.",
+      "Alarm batas suhu aktif memantau kondisi inkubator di atas 38,2°C dan area penyimpanan di atas 6°C, dengan status saat ini berada dalam kondisi aman. Fitur ini dirancang agar kamu tidak perlu terus-menerus menatap layar untuk mengetahui apakah ada kenaikan suhu yang melewati ambang batas. Pastikan koneksi sistem tetap berjalan agar peringatan tidak terlewat."
+    ]
+  },
+  {
+    "input": "rekap suhu inkubator dan penyimpanan",
+    "response": [
+      "Sebagai ringkasan pemantauan saat ini, inkubator penetasan berada di suhu 37,6°C dengan kelembapan 58% yang masih normal untuk penetasan, sementara rak penyimpanan berada di suhu 14°C yang cukup untuk simpan jangka pendek. Untuk penyimpanan lebih dari seminggu, suhu dingin stabil 1°C hingga 4°C lebih disarankan, sedangkan batas peringatan otomatis aktif di atas 38,2°C untuk inkubator dan di atas 6°C untuk penyimpanan. Semua informasi ini bisa terus disesuaikan sesuai kebutuhan pemantauanmu.",
+      "Ringkasan kondisi terkini menunjukkan inkubator stabil di 37,6°C dengan kelembapan 58% dan ruang penyimpanan tercatat di 14°C. Inkubator aman untuk fase penetasan, penyimpanan 14°C cocok untuk jangka pendek sedangkan 1°C sampai 4°C ideal untuk simpan lebih lama, dan alarm otomatis siap berbunyi jika inkubator melewati 38,2°C atau penyimpanan melewati 6°C. Jika ada data baru yang ingin dicek, silakan sampaikan saja."
+    ]
+  }
+]
